@@ -1,0 +1,7 @@
+{
+  "name": "Luxe Noël - Golden Edition",
+  "description": "A majestic, cinematic 3D Christmas tree visualization featuring gold-sparkling pine particles, a crystal star topper, and high-fidelity golden ornaments, wrapped in a luxurious user interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
